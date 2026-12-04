@@ -187,7 +187,7 @@ Step-by-step in [WALKTHROUGH.md](WALKTHROUGH.md). Reasoning in [ARCHITECTURE.md]
 | Source manager is in provisioning scope and matched to the existing Entra user | [Duplicate-create error](screenshots/04-lifecycle-workflows/manager-link-fix/04-04-duplicate-error-manager-out-of-scope.png) before the fix; after it, [the run](screenshots/04-lifecycle-workflows/manager-link-fix/04-10-employee-manager-relationship-linked.png) reports 0 new and 6 updated | ✔ |
 | Manager relationship is applied to the employee | [Manager resolved on the Entra user](screenshots/04-lifecycle-workflows/manager-link-fix/04-11-daniel-vance-manager-linked.png) | ✔ |
 | Manager notification has a real mailbox recipient | [The leaver email task failing on the manager attribute](screenshots/04-lifecycle-workflows/manager-link-fix/04-13-leaver-email-task-failed-manager-attribute.png), then [the notification delivered to the manager's mailbox](screenshots/04-lifecycle-workflows/manager-link-fix/04-12-manager-mail-and-successful-task-run.png) | ✔ |
-| Workflow tested on demand before scheduling | Workflow run history | ⬚ |
+| Workflow tested on demand before scheduling | [Leaver run history with per-task results](screenshots/04-lifecycle-workflows/manager-link-fix/04-13-leaver-email-task-failed-manager-attribute.png), 10/1/2026 05:04 | ✔ |
 
 ### Track 5, access reviews
 
