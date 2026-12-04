@@ -54,6 +54,8 @@ In the API-driven provisioning app's attribute mapping, configure a stable match
 
 The readiness output reported manager accounts with blank Entra `mail` values (50 employee-manager relationships in one test run; this is a relationship count, not necessarily 50 distinct managers).
 
+The Leaver workflow shows the same gap at run time. On the 10/1/2026 05:04 run for one leaver, [the "Send email before user's last day" task failed with `manager attribute is missing or invalid`](screenshots/04-lifecycle-workflows/manager-link-fix/04-13-leaver-email-task-failed-manager-attribute.png) while "Remove all licenses for user" completed in the same run. Entra reports that error both when no manager is set and when the manager cannot be mailed, so the frame proves the task failed on the manager attribute without distinguishing which of the two it was.
+
 **Cause**
 
 The manager relationship and the manager's mailbox are different things. BambooHR may identify the manager, but a blank Entra `mail` can mean there is no provisioned mailbox. Setting a text address on the user does not create a mailbox and can make a task appear successful while mail is undeliverable.
